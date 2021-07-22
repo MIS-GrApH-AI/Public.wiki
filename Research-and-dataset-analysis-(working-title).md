@@ -14,7 +14,7 @@ Approaches:
 - use of primary care database (if one can be obtained, please contact us)
 
 Current clinical challenges:
-- 
+- text
 
 Current needs:
 - primary care dataset
