@@ -1,0 +1,88 @@
+<ul>
+      <li><b>Contacts:</b>
+        <ul>
+          <li>Etienne Saliez, etienne@saliez.be , ...</li>
+        </ul>
+      </li>
+      <li><b>Problem:</b>
+        <ul>
+          <li>Medical users do not like computer languages. </li>
+        </ul>
+      </li>
+      <li><b>Objectives: </b>
+        <ul>
+          <li> Make graphs easy to read. Conversion of logical components of
+            graph into visual representation.</li>
+          <li>Make graphs easy to write and to maintain.</li>
+          <li>Support patient information sharing, making adapted presentations
+            for healthcare professional having specific interests and
+            responsibilities (e.g. GP, specialists, nurses).</li>
+        </ul>
+      </li>
+      <li><b>Approaches: </b>
+        <ul>
+          <li>Identification of most important logical types and properties of
+            nodes and edges in medical graphs.</li>
+          <li>Identification of available visual clues (color, shape, size, ...)</li>
+          <li>Experimentation of conversions between logical arguments and their
+            visual representation. Comparisons between several way of
+            conversions according to the preference of test users.</li>
+          <li>Initial focus on the relations between observations and suspected
+            problems as well between problems and recommended actions. More
+            simply said, between symptoms, problems and treatments. <br>
+            However visualizations could also matter for graphs dealing with
+            organizational issues in healthcare.</li>
+          <li>Creation of prototypes including at least functionalities of:
+            <ul>
+              <li>Visual clues in order to facilitate the understanding of
+                graphs, as for example using "neovis".</li>
+              <li>Navigation in order to move easily to related concepts.</li>
+              <li>Interactivity in order to create and modify graphs, as for
+                example "arrows.app". </li>
+              <li>Activation of procedures.</li>
+            </ul>
+          </li>
+          <li>At a later stage more advanced exploration of the possibilities of
+            graphs representation in 3 or even 4 dimentional virtual reality.</li>
+          <li>Collaboration with Natural Language Processing:<br>
+            <ul>
+              <li>At one side graph visualization is an attempt from the machine
+                side in order to improve the understanding by humans. </li>
+              <li>At the other side NLP is an attempt from the human side to
+                facilitate the processing by machines. Conversion of sentences
+                in graphs elements.</li>
+            </ul>
+          </li>
+          <li>..</li>
+        </ul>
+      </li>
+      <li><b>Dependencies:</b>
+        <ul>
+          <li>Assume a begin of a medical knowledge data base with guidelines
+            about identification of concepts and of relations types.</li>
+          <li>Need an experimental graph database with a few graphs of anonymous
+            typical patient records.</li>
+        </ul>
+      </li>
+      <li><b>Links to working group documents:</b>
+        <ul>
+          <li>Discussions:
+            <ul>
+              <li>https://slack.com/ ---&gt; "GrApH AI" ---&gt; channel " #
+                human-machine-interface ", <a href="https://app.slack.com/client/T021RPKHKAS/C0220KCRT98">https://app.slack.com/client/T021RPKHKAS/C0220KCRT98</a>
+                ,</li>
+              <li>Specifications: ...</li>
+              <li>Prototypes: ...</li>
+              <li>...</li>
+            </ul>
+          </li>
+          <li>References: ...</li>
+          <li>Evaluation of results:
+            <ul>
+              <li>By external test persons.</li>
+            </ul>
+          </li>
+          <li>......</li>
+        </ul>
+      </li>
+    </ul>
